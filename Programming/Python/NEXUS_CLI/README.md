@@ -19,15 +19,9 @@
 Requires **Python 3.9+**.
 
 ```bash
-git clone https://github.com/20player11/nexus-cli.git
-cd nexus-cli
-pip install -r requirements.txt
-```
-
-Or install dependencies directly:
-
-```bash
-pip install textual psutil
+git clone https://github.com/20player11/NEXUS-CLI.git
+cd NEXUS-CLI/Programming/Python/NEXUS_CLI
+python -m pip install textual psutil
 ```
 
 ## Usage
